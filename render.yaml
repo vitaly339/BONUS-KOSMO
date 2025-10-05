@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: bonus-kosmo
+    env: node
+    plan: free
+    rootDir: BonusDashboard
+    buildCommand: npm ci && npm run build
+    startCommand: npm run start
